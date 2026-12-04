@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:41:06.060Z",
+  "updatedAt": "2026-12-04T09:12:23.251Z",
   "source": "Yahoo Finance (delayed)",
   "items": [
     {
@@ -7,8 +7,8 @@
       "name": "S&P 500",
       "symbol": "^GSPC",
       "unit": "pts",
-      "price": 7403.13,
-      "change7d": 3.07,
+      "price": 7405.98,
+      "change7d": 3.11,
       "asOf": "2026-12-03"
     },
     {
@@ -16,18 +16,18 @@
       "name": "Gold",
       "symbol": "GC=F",
       "unit": "oz",
-      "price": 3774,
-      "change7d": 6.74,
-      "asOf": "2026-12-03"
+      "price": 3663.7,
+      "change7d": 3.62,
+      "asOf": "2026-12-04"
     },
     {
       "id": "silver",
       "name": "Silver",
       "symbol": "SI=F",
       "unit": "oz",
-      "price": 46.52,
-      "change7d": 16.14,
-      "asOf": "2026-12-03"
+      "price": 43.48,
+      "change7d": 8.56,
+      "asOf": "2026-12-04"
     }
   ]
 }
